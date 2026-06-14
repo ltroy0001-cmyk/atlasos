@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AtlasOS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="sidebar">
+    <h1>AtlasOS</h1>
+
+    <button onclick="showSection('dashboard')">Dashboard</button>
+    <button onclick="showSection('realestate')">Real Estate</button>
+    <button onclick="showSection('business')">Businesses</button>
+    <button onclick="showSection('investors')">Investors</button>
+</div>
+
+<div class="main">
+
+    <div id="dashboard" class="section">
+        <h2>Dashboard</h2>
+
+        <div class="card">
+            <h3>Real Estate Deals</h3>
+            <p id="propertyCount">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Business Deals</h3>
+            <p id="businessCount">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Investors</h3>
+            <p id="investorCount">0</p>
+        </div>
+    </div>
+
+    <div id="realestate" class="section hidden">
+        <h2>Real Estate Deals</h2>
+
+        <input id="propertyName" placeholder="Property Name">
+        <button onclick="addProperty()">Add Property</button>
+
+        <ul id="propertyList"></ul>
+    </div>
+
+    <div id="business" class="section hidden">
+        <h2>Business Deals</h2>
+
+        <input id="businessName" placeholder="Business Name">
+        <button onclick="addBusiness()">Add Business</button>
+
+        <ul id="businessList"></ul>
+    </div>
+
+    <div id="investors" class="section hidden">
+        <h2>Investors</h2>
+
+        <input id="investorName" placeholder="Investor Name">
+        <button onclick="addInvestor()">Add Investor</button>
+
+        <ul id="investorList"></ul>
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
